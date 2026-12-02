@@ -8,11 +8,20 @@
   box-sizing: border-box; 
 }
 
-body {
-  font-family: 'Oswald', sans-serif;
+header{
+    background-color:  #303030;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 35px;
 }
 
-h1 {
-  font-family: 'Montserrat', sans-serif;
+.logo{
+    width: 100px;
 }
+
+.lupa{
+    width: 25px;
+}
+
 
